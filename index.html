@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Luxury Car Rental - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Luxury Rentals</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-5">
+    <h3>Get a Rental Quotation</h3>
+
+    <div class="mb-3">
+        <label class="form-label">Select Car Model</label>
+        <select id="carModel" class="form-select">
+            <option value="">-- Select --</option>
+            <option value="300">Audi R8 (€300/day)</option>
+            <option value="250">BMW M4 (€250/day)</option>
+            <option value="200">Mercedes C63 (€200/day)</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Number of Days</label>
+        <input type="number" id="days" class="form-control" placeholder="Enter days">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Driver Age</label><br>
+        <input type="radio" name="age" value="30"> 30 or above
+        <input type="radio" name="age" value="20" class="ms-3"> Below 30
+    </div>
+
+    <div class="mb-3">
+        <input type="checkbox" id="assistance">
+        <label>Roadside Assistance (+€150)</label>
+    </div>
+
+    <button class="btn btn-warning" onclick="ValidateAndCalculate()">Calculate</button>
+
+    <div id="result" class="mt-4"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
